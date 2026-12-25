@@ -1,5 +1,6 @@
 # macOS system files
 .DS_Store
+**/.DS_Store
 
 # KiCad temporary, lock, and backup files
 *.lck
@@ -10,3 +11,4 @@ _autosave-*
 
 # Stray plugin logs
 *.log
+
