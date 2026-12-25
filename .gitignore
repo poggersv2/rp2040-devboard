@@ -1,6 +1,8 @@
 # macOS system files
 .DS_Store
 **/.DS_Store
+docs/.DS_Store
+
 
 # KiCad temporary, lock, and backup files
 *.lck
