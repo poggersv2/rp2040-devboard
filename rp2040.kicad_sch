@@ -1957,207 +1957,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "EasyEDA:TS-1088-AR02016"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 0 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TS-1088-AR02016"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "EasyEDA:SW-SMD_L3.9-W3.0-P4.45"
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://lcsc.com/product-detail/Tactile-Switches_XUNPU-TS-1088-AR02016_C720477.html"
-				(at 0 -11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "XUNPU(讯普)"
-				(at 0 -13.97 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "TS-1088-AR02016"
-				(at 0 -16.51 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C720477"
-				(at 0 -19.05 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Tactile Switches"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TS-1088-AR02016_0_1"
-				(polyline
-					(pts
-						(xy -5.08 -1.27) (xy -2.54 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.29 -0.76) (xy 2.03 0.51)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -2.03 -1.27)
-					(radius 0.51)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.03 -1.27)
-					(radius 0.51)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -1.27) (xy 2.54 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at -7.62 -1.27 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 7.62 -1.27 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "LED:WS2812B"
 			(pin_names
 				(offset 0.254)
@@ -5332,6 +5131,170 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+1V1"
 			(power global)
 			(pin_numbers
@@ -6266,7 +6229,7 @@
 		(uuid "7ae07c63-5935-4ac5-b3fc-ecee8fb6afd3")
 	)
 	(junction
-		(at 46.99 137.16)
+		(at 49.53 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "811fafa7-b6e6-4c4d-98b5-dbeaace01569")
@@ -6308,7 +6271,7 @@
 		(uuid "9b853ca5-8991-4dbc-bc11-ce9220863702")
 	)
 	(junction
-		(at 55.88 129.54)
+		(at 58.42 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9dc5fc25-912c-4707-ac0c-463d0974c615")
@@ -6392,7 +6355,7 @@
 		(uuid "eb7d11db-c895-4f77-9fc3-f4c3a0a7b497")
 	)
 	(junction
-		(at 35.56 129.54)
+		(at 38.1 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ed44ba01-64c1-4caa-8edf-50d9445181b3")
@@ -6517,7 +6480,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 137.16) (xy 55.88 137.16)
+			(xy 38.1 144.78) (xy 58.42 144.78)
 		)
 		(stroke
 			(width 0)
@@ -6657,7 +6620,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 129.54) (xy 55.88 129.54)
+			(xy 63.5 137.16) (xy 58.42 137.16)
 		)
 		(stroke
 			(width 0)
@@ -7007,7 +6970,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 129.54) (xy 55.88 129.54)
+			(xy 53.34 137.16) (xy 58.42 137.16)
 		)
 		(stroke
 			(width 0)
@@ -7017,7 +6980,7 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 139.7) (xy 46.99 137.16)
+			(xy 49.53 147.32) (xy 49.53 144.78)
 		)
 		(stroke
 			(width 0)
@@ -7037,7 +7000,7 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 129.54) (xy 43.18 129.54)
+			(xy 29.21 137.16) (xy 45.72 137.16)
 		)
 		(stroke
 			(width 0)
@@ -7117,7 +7080,7 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 137.16) (xy 46.99 134.62)
+			(xy 49.53 144.78) (xy 49.53 142.24)
 		)
 		(stroke
 			(width 0)
@@ -8889,7 +8852,7 @@
 	)
 	(global_label "XOUT"
 		(shape bidirectional)
-		(at 68.58 129.54 0)
+		(at 71.12 137.16 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8899,7 +8862,7 @@
 		)
 		(uuid "cdadd3af-9d92-4f0b-9c03-a7a73274f689")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 77.5146 129.54 0)
+			(at 80.0546 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9091,7 +9054,7 @@
 	)
 	(global_label "XIN"
 		(shape bidirectional)
-		(at 26.67 129.54 180)
+		(at 29.21 137.16 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9101,7 +9064,7 @@
 		)
 		(uuid "f1c9ceed-fa3c-4edf-9f81-5c630140540c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 19.4287 129.54 0)
+			(at 21.9687 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10011,6 +9974,97 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 34.29 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "28e39122-1619-4630-8280-9bb6a6b2a57d")
+		(property "Reference" "SW4"
+			(at 34.29 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 34.29 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EasyEDA:SW-SMD_L3.9-W3.0-P4.45"
+			(at 34.29 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 34.29 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C455280"
+			(at 34.29 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9414ec48-b279-47a5-bba5-57f7878bc682")
+		)
+		(pin "2"
+			(uuid "9a8f9d93-f7d2-48d5-a549-cabcc7a35f32")
+		)
+		(instances
+			(project "rp2040"
+				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
+					(reference "SW4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 45.72 85.09 180)
 		(unit 1)
@@ -10171,6 +10225,97 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 34.29 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "30eddc63-9e8e-4698-bb01-bc7e3d381b03")
+		(property "Reference" "SW3"
+			(at 34.29 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 34.29 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EasyEDA:SW-SMD_L3.9-W3.0-P4.45"
+			(at 34.29 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 34.29 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C455280"
+			(at 34.29 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6056c3e6-6314-4d34-aedf-7443bb4f4bba")
+		)
+		(pin "2"
+			(uuid "c2ce296a-38a1-4819-9834-76be8e077099")
+		)
+		(instances
+			(project "rp2040"
+				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
+					(reference "SW3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 21.59 186.69 180)
 		(unit 1)
@@ -10250,7 +10395,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 46.99 139.7 0)
+		(at 49.53 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10261,7 +10406,7 @@
 		(fields_autoplaced yes)
 		(uuid "37df58f9-4b81-4347-aba5-afb635849928")
 		(property "Reference" "#PWR017"
-			(at 46.99 146.05 0)
+			(at 49.53 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10272,7 +10417,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 46.99 144.78 0)
+			(at 49.53 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10282,7 +10427,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 46.99 139.7 0)
+			(at 49.53 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10293,7 +10438,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 46.99 139.7 0)
+			(at 49.53 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10304,7 +10449,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 46.99 139.7 0)
+			(at 49.53 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10804,7 +10949,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 55.88 133.35 0)
+		(at 58.42 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10815,7 +10960,7 @@
 		(fields_autoplaced yes)
 		(uuid "420f9e62-30b5-4520-833f-f1e93f2d75ae")
 		(property "Reference" "C16"
-			(at 59.69 132.0799 0)
+			(at 62.23 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10826,7 +10971,7 @@
 			)
 		)
 		(property "Value" "15pF"
-			(at 59.69 134.6199 0)
+			(at 62.23 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10837,7 +10982,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 56.8452 137.16 0)
+			(at 59.3852 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10848,7 +10993,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 133.35 0)
+			(at 58.42 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10859,7 +11004,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 55.88 133.35 0)
+			(at 58.42 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11819,7 +11964,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 35.56 133.35 0)
+		(at 38.1 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11830,7 +11975,7 @@
 		(fields_autoplaced yes)
 		(uuid "5f7d48ab-41c0-470e-ad48-e08943861c58")
 		(property "Reference" "C15"
-			(at 39.37 132.0799 0)
+			(at 41.91 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11841,7 +11986,7 @@
 			)
 		)
 		(property "Value" "15pF"
-			(at 39.37 134.6199 0)
+			(at 41.91 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11852,7 +11997,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 36.5252 137.16 0)
+			(at 39.0652 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11863,7 +12008,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 35.56 133.35 0)
+			(at 38.1 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11874,7 +12019,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 35.56 133.35 0)
+			(at 38.1 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11901,7 +12046,7 @@
 	)
 	(symbol
 		(lib_id "Device:Crystal_GND24")
-		(at 46.99 129.54 0)
+		(at 49.53 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11912,7 +12057,7 @@
 		(fields_autoplaced yes)
 		(uuid "65e1df25-26da-4036-a24f-cd14a605828a")
 		(property "Reference" "Y1"
-			(at 46.99 120.65 0)
+			(at 49.53 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11922,7 +12067,7 @@
 			)
 		)
 		(property "Value" "12MHz"
-			(at 46.99 123.19 0)
+			(at 49.53 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11932,7 +12077,7 @@
 			)
 		)
 		(property "Footprint" "EasyEDA:CRYSTAL-SMD_4P-L3.2-W2.5-BL"
-			(at 46.99 129.54 0)
+			(at 49.53 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11943,7 +12088,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 46.99 129.54 0)
+			(at 49.53 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11954,7 +12099,7 @@
 			)
 		)
 		(property "Description" "Four pin crystal, GND on pins 2 and 4"
-			(at 46.99 129.54 0)
+			(at 49.53 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11965,7 +12110,7 @@
 			)
 		)
 		(property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
-			(at 46.99 142.24 0)
+			(at 49.53 149.86 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -11976,7 +12121,7 @@
 			)
 		)
 		(property private "KLC_S4.1" "Some pins are on 50mil grid to make the symbol small"
-			(at 46.99 144.78 0)
+			(at 49.53 152.4 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -13191,7 +13336,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 24.13 88.9 0)
+		(at 29.21 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13202,7 +13347,7 @@
 		(fields_autoplaced yes)
 		(uuid "96c75232-b8ee-41ee-ad7f-b0fa9be63659")
 		(property "Reference" "#PWR027"
-			(at 24.13 95.25 0)
+			(at 29.21 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13213,7 +13358,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 24.13 93.98 0)
+			(at 29.21 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13223,7 +13368,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 24.13 88.9 0)
+			(at 29.21 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13234,7 +13379,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 24.13 88.9 0)
+			(at 29.21 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13245,7 +13390,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 24.13 88.9 0)
+			(at 29.21 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13802,7 +13947,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 24.13 105.41 0)
+		(at 29.21 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13813,7 +13958,7 @@
 		(fields_autoplaced yes)
 		(uuid "bdc7e000-8538-4219-99b1-b08b4546ebfc")
 		(property "Reference" "#PWR014"
-			(at 24.13 111.76 0)
+			(at 29.21 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13824,7 +13969,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 24.13 110.49 0)
+			(at 29.21 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13834,7 +13979,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 24.13 105.41 0)
+			(at 29.21 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13845,7 +13990,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 24.13 105.41 0)
+			(at 29.21 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13856,7 +14001,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 24.13 105.41 0)
+			(at 29.21 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13880,7 +14025,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 64.77 129.54 270)
+		(at 67.31 137.16 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13891,7 +14036,7 @@
 		(fields_autoplaced yes)
 		(uuid "c0099f30-fe15-4ce8-8ec0-07654bf588df")
 		(property "Reference" "R4"
-			(at 64.77 123.19 90)
+			(at 67.31 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13901,7 +14046,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 64.77 125.73 90)
+			(at 67.31 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13911,7 +14056,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 64.77 127.762 90)
+			(at 67.31 135.382 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13922,7 +14067,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 129.54 0)
+			(at 67.31 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13933,7 +14078,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 64.77 129.54 0)
+			(at 67.31 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14873,119 +15018,6 @@
 		)
 	)
 	(symbol
-		(lib_id "EasyEDA:TS-1088-AR02016")
-		(at 31.75 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e2940880-c1c9-4023-b52c-39eb8abfe4dd")
-		(property "Reference" "SW2"
-			(at 31.75 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TS-1088-AR02016"
-			(at 31.75 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "EasyEDA:SW-SMD_L3.9-W3.0-P4.45"
-			(at 31.75 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Tactile-Switches_XUNPU-TS-1088-AR02016_C720477.html"
-			(at 31.75 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 31.75 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "XUNPU(讯普)"
-			(at 31.75 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TS-1088-AR02016"
-			(at 31.75 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C720477"
-			(at 31.75 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "46d44c6c-bd73-4659-858d-7a30316bf54b")
-		)
-		(pin "1"
-			(uuid "046c892b-dec7-4a06-aed5-52a225be801d")
-		)
-		(instances
-			(project "rp2040"
-				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
-					(reference "SW2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 269.24 62.23 0)
 		(unit 1)
@@ -15304,119 +15336,6 @@
 			(project "rp2040"
 				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
 					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "EasyEDA:TS-1088-AR02016")
-		(at 31.75 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e742e0e3-05d5-469a-9964-b3c373fd0695")
-		(property "Reference" "SW1"
-			(at 31.75 99.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TS-1088-AR02016"
-			(at 31.75 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "EasyEDA:SW-SMD_L3.9-W3.0-P4.45"
-			(at 31.75 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Tactile-Switches_XUNPU-TS-1088-AR02016_C720477.html"
-			(at 31.75 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 31.75 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "XUNPU(讯普)"
-			(at 31.75 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TS-1088-AR02016"
-			(at 31.75 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C720477"
-			(at 31.75 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a4bdc336-d82a-41b2-8e77-401b47d71939")
-		)
-		(pin "1"
-			(uuid "c91b10c3-165b-4105-a5d4-b20f360894a7")
-		)
-		(instances
-			(project "rp2040"
-				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
-					(reference "SW1")
 					(unit 1)
 				)
 			)
