@@ -6230,12 +6230,6 @@
 		(uuid "3a3c3d79-98f8-459e-af0c-107203e6c210")
 	)
 	(junction
-		(at 260.35 31.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3eb0a443-7ecc-49f4-b694-0cca980dc9ea")
-	)
-	(junction
 		(at 248.92 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6264,6 +6258,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6f2776b6-7285-4b25-a69e-0d312e7699eb")
+	)
+	(junction
+		(at 60.96 24.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "721575eb-1ac2-4dba-9e9b-3595e986a866")
 	)
 	(junction
 		(at 246.38 31.75)
@@ -6332,12 +6332,6 @@
 		(uuid "9dc5fc25-912c-4707-ac0c-463d0974c615")
 	)
 	(junction
-		(at 260.35 24.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a0b94ab3-8379-4fab-adec-cdcef492dc21")
-	)
-	(junction
 		(at 49.53 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6384,12 +6378,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dc5f23ff-8207-4cbf-acdb-40137bd7fc89")
-	)
-	(junction
-		(at 60.96 24.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "de124ee3-7105-4926-ac6d-7369e1a5ad2b")
 	)
 	(junction
 		(at 105.41 34.29)
@@ -6446,6 +6434,10 @@
 	(no_connect
 		(at 234.95 109.22)
 		(uuid "29faa364-17c6-4382-b39b-7fa4eaa43006")
+	)
+	(no_connect
+		(at 256.54 68.58)
+		(uuid "a3697853-f661-4fe5-af5d-bcdfa5abb34a")
 	)
 	(no_connect
 		(at 45.72 52.07)
@@ -6520,6 +6512,16 @@
 			(type default)
 		)
 		(uuid "17e79627-14c4-417f-a509-5bf93e0e13fe")
+	)
+	(wire
+		(pts
+			(xy 60.96 24.13) (xy 69.85 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "180f8ce3-cec1-4e4a-9bba-f432faebb124")
 	)
 	(wire
 		(pts
@@ -6670,16 +6672,6 @@
 			(type default)
 		)
 		(uuid "36ab2e37-a8a3-4445-8264-46fd3d1fbf53")
-	)
-	(wire
-		(pts
-			(xy 60.96 24.13) (xy 69.85 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38b4551c-780f-43c2-8a4f-1be751d336b5")
 	)
 	(wire
 		(pts
@@ -6843,16 +6835,6 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 31.75) (xy 274.32 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "71a8b98b-5f2b-45ad-b056-cba3cfefa88d")
-	)
-	(wire
-		(pts
 			(xy 250.19 101.6) (xy 250.19 114.3)
 		)
 		(stroke
@@ -6890,16 +6872,6 @@
 			(type default)
 		)
 		(uuid "82053eeb-3ce0-4b9c-b31f-488d670ed888")
-	)
-	(wire
-		(pts
-			(xy 133.35 189.23) (xy 139.7 189.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82d13027-467f-4674-8e9c-83010f826989")
 	)
 	(wire
 		(pts
@@ -7000,16 +6972,6 @@
 			(type default)
 		)
 		(uuid "a13af6c4-322b-4959-a7ee-4e4fb4254195")
-	)
-	(wire
-		(pts
-			(xy 116.84 189.23) (xy 125.73 189.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a337be56-6974-4b93-8579-cceb4d4c0682")
 	)
 	(wire
 		(pts
@@ -7213,6 +7175,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 186.69) (xy 110.49 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9e8d074-3ba2-459c-93be-06cff93ef83a")
+	)
+	(wire
+		(pts
 			(xy 119.38 118.11) (xy 123.19 118.11)
 		)
 		(stroke
@@ -7310,16 +7282,6 @@
 			(type default)
 		)
 		(uuid "df7bf959-8624-4383-b2fe-4d820d796e44")
-	)
-	(wire
-		(pts
-			(xy 260.35 24.13) (xy 274.32 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3323b5f-1001-41f3-897d-f822c54cb8a6")
 	)
 	(wire
 		(pts
@@ -7432,7 +7394,7 @@
 		(uuid "0386c7cc-1837-4e43-8f36-e6e469975434")
 	)
 	(label "~{CS}"
-		(at 139.7 189.23 0)
+		(at 128.27 186.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7460,6 +7422,16 @@
 			(justify left bottom)
 		)
 		(uuid "38826339-49d5-4117-999e-62b7e0ec6914")
+	)
+	(label "VBUS_F"
+		(at 62.23 24.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3a6cc4f8-a0c1-4316-aefc-91f924bf7e46")
 	)
 	(label "USB_D-"
 		(at 45.72 39.37 0)
@@ -7501,16 +7473,6 @@
 		)
 		(uuid "781024f4-6359-4a32-ba54-279f0ba4aca1")
 	)
-	(label "D+"
-		(at 118.11 97.79 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7f12cbb5-5dee-401a-880d-33814a7e16ca")
-	)
 	(label "IO1"
 		(at 17.78 123.19 0)
 		(effects
@@ -7541,16 +7503,6 @@
 		)
 		(uuid "96ce238d-96b1-4dd5-858d-17492ee2c4f8")
 	)
-	(label "VBUS_F"
-		(at 62.23 24.13 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9a456b4a-9ef6-4418-8b68-a5673f713ea2")
-	)
 	(label "CLK"
 		(at 119.38 107.95 0)
 		(effects
@@ -7580,26 +7532,6 @@
 			(justify left bottom)
 		)
 		(uuid "c9c2c0d6-13b5-40f7-ad49-9ac632713088")
-	)
-	(label "BOOTSEL"
-		(at 116.84 189.23 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "dd9a6197-4971-4eaa-94db-c97151e1e815")
-	)
-	(label "D-"
-		(at 118.11 95.25 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "de590cc9-961a-4286-8c28-8bfa511cb254")
 	)
 	(label "CLK"
 		(at 74.93 125.73 0)
@@ -10117,6 +10049,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 106.68 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "282c4a20-6c1e-4f77-b9aa-073e117e478c")
+		(property "Reference" "#PWR014"
+			(at 106.68 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 106.68 191.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 106.68 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 106.68 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "88ab916f-553c-4140-aa90-51fa1d4f3085")
+		)
+		(instances
+			(project "rp2040"
+				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 111.76 172.72 0)
 		(unit 1)
@@ -10291,7 +10301,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 111.76 189.23 0)
+		(at 123.19 186.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10302,7 +10312,7 @@
 		(fields_autoplaced yes)
 		(uuid "30eddc63-9e8e-4698-bb01-bc7e3d381b03")
 		(property "Reference" "SW3"
-			(at 111.76 181.61 0)
+			(at 123.19 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10312,7 +10322,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 111.76 184.15 0)
+			(at 123.19 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10322,7 +10332,7 @@
 			)
 		)
 		(property "Footprint" "EasyEDA:SW-SMD_L3.9-W3.0-P4.45"
-			(at 111.76 184.15 0)
+			(at 123.19 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10333,7 +10343,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 184.15 0)
+			(at 123.19 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10344,7 +10354,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 111.76 189.23 0)
+			(at 123.19 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10355,7 +10365,7 @@
 			)
 		)
 		(property "LCSC Part" "C455280"
-			(at 111.76 189.23 0)
+			(at 123.19 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11171,109 +11181,6 @@
 			(project "rp2040"
 				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
 					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Polyfuse")
-		(at 57.15 24.13 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "455e8650-1a7b-4ab0-a5b8-526f4db8003d")
-		(property "Reference" "F1"
-			(at 57.15 17.78 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "500mA"
-			(at 57.15 20.32 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 52.07 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
-			(at 57.15 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C22624"
-			(at 57.15 24.13 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "B5819WS"
-			(at 57.15 24.13 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "4ecc6cd2-3510-43e8-8ffd-b075c1ad7a9b")
-		)
-		(pin "1"
-			(uuid "0af27638-6851-4fcb-aad1-70d79abb43ee")
-		)
-		(instances
-			(project "rp2040"
-				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
-					(reference "F1")
 					(unit 1)
 				)
 			)
@@ -12106,6 +12013,98 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Polyfuse")
+		(at 57.15 24.13 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5f7a628e-95d9-4c92-9878-61eab315b05f")
+		(property "Reference" "F1"
+			(at 57.15 17.78 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Polyfuse"
+			(at 57.15 20.32 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_0603_1608Metric"
+			(at 62.23 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+			(at 57.15 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C207015"
+			(at 57.15 24.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f70371bf-c1b4-47b9-9431-665626df942a")
+		)
+		(pin "1"
+			(uuid "0837cc2c-505a-4d8c-a6c0-6c0af20a6ae0")
+		)
+		(instances
+			(project "rp2040"
+				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
+					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 46.99 184.15 0)
 		(unit 1)
@@ -12290,168 +12289,6 @@
 			(project "rp2040"
 				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
 					(reference "Y1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 129.54 189.23 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "66126b5e-2469-456a-a844-1e0da2f13dd3")
-		(property "Reference" "R3"
-			(at 129.54 182.88 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 129.54 185.42 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 129.54 187.452 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 129.54 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ec6e45d4-0727-4bf2-9297-b88cb3c88bf6")
-		)
-		(pin "2"
-			(uuid "56e75f70-95d4-4ce2-bcc4-35b861d6b45d")
-		)
-		(instances
-			(project "rp2040"
-				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 274.32 27.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "68eb295f-66c0-4d1d-a674-88d4c19f1cc2")
-		(property "Reference" "C13"
-			(at 278.13 26.6699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 278.13 29.2099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 275.2852 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 274.32 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 274.32 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "86e2a9f2-d1b7-4f80-b9f4-20b27cd7e3af")
-		)
-		(pin "1"
-			(uuid "84fa35d4-acad-4f4f-b0db-551ba3f68fe6")
-		)
-		(instances
-			(project "rp2040"
-				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
-					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -13634,6 +13471,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 114.3 186.69 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9a8a41fe-7063-4b27-b131-1cf114d5d8a2")
+		(property "Reference" "R3"
+			(at 114.3 180.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 114.3 182.88 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 114.3 184.912 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 114.3 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "94ac26f8-32d7-4ea9-b68b-b46a533c0225")
+		)
+		(pin "2"
+			(uuid "0780ce5a-940e-49a3-9f98-b52ed8ee209c")
+		)
+		(instances
+			(project "rp2040"
+				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 204.47 27.94 0)
 		(unit 1)
@@ -14167,84 +14084,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 106.68 189.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bdc7e000-8538-4219-99b1-b08b4546ebfc")
-		(property "Reference" "#PWR014"
-			(at 106.68 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 106.68 194.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 106.68 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 106.68 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "794037e6-507d-4880-b6eb-43169c627425")
-		)
-		(instances
-			(project "rp2040"
-				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
-					(reference "#PWR014")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 76.2 180.34 270)
 		(unit 1)
@@ -14514,7 +14353,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm"
+		(property "Footprint" "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm_ThermalVias"
 			(at 148.59 110.49 0)
 			(hide yes)
 			(show_name no)
