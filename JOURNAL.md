@@ -10,15 +10,16 @@ total_time: "20h"
 
 I did some research on the RP2040 vs the RP2350, and chose the RP2040 because it was easier to design. I found a lot of reference documentation, including an official minimal design guide by Raspberry Pi that explained the design choices.
 
-Then I got started with the schematic.
+Then I got started with the schematic by placing the required parts like the USB C and rp2040, along with the LDO. 
+
+![Power circuit](docs/journal/imgs/power.png)
+
 
 **Total time spent: 3h 0m**
 
 # December 24, 2026: Power, USB and the schematic
 
 The documentation used 8 decoupling caps for 3v3 and 3 for 1v1. Apparently USB needs a 27 ohm termination resistor to be impedance matched. I got started with the power circuitry, which was just a polyfuse, Schottky diode and a linear regulator (and a USBLC6-2SC6 for ESD protection). I also added BOOTSEL and reset buttons, and a WS2812B with a 3v3 to 5V level shifter, because the NeoPixel needed a 5V signal instead of the RP2040's 3v3 one.
-
-![Power circuit](docs/journal/imgs/power.png)
 
 ![Crystal circuit](docs/journal/imgs/crystal.png)
 
