@@ -21,6 +21,8 @@ Made as part of Hack Club Fabricate!
 ## PCB
  
 ![PCB layout](docs/readme/imgs/pcb.png)
+
+**STEP file of the PCB can be found at [`production/3d/rp2040.step`](production/3d/rp2040.step)**
  
 ## File structure
  
