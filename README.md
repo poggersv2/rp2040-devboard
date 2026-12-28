@@ -5,7 +5,7 @@ Made as part of Hack Club Fabricate!
 ![Front 3D view of the board](docs/readme/imgs/front-3d-view.png)
 ![Back 3D view of the board](docs/readme/imgs/back-3d-view.png)
  
-## **For the final, consolidated BOM, refer to BOM.csv in `bom/`!**
+## **For the final, consolidated BOM, refer to BOM.csv!!**
 
 ## Features
 - 2 MB QSPI flash (W25Q16JV) (couldn't fit the 16MB version 😭)
