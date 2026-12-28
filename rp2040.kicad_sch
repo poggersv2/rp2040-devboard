@@ -6428,6 +6428,10 @@
 		(uuid "fef7be40-d5f3-4e8f-aa15-accfb30a8aad")
 	)
 	(no_connect
+		(at 173.99 148.59)
+		(uuid "1b05ea29-b451-4641-8cd2-2c03de93d70b")
+	)
+	(no_connect
 		(at 45.72 54.61)
 		(uuid "21495e5a-a700-440e-b251-e5e06411f90d")
 	)
@@ -6436,8 +6440,16 @@
 		(uuid "29faa364-17c6-4382-b39b-7fa4eaa43006")
 	)
 	(no_connect
+		(at 173.99 133.35)
+		(uuid "6f3ef786-4eda-448b-b2ac-01a1c37d06fa")
+	)
+	(no_connect
 		(at 256.54 68.58)
 		(uuid "a3697853-f661-4fe5-af5d-bcdfa5abb34a")
+	)
+	(no_connect
+		(at 173.99 130.81)
+		(uuid "e15274fe-1ff0-40e6-b1c1-29e392ccf056")
 	)
 	(no_connect
 		(at 45.72 52.07)
@@ -7705,28 +7717,6 @@
 			)
 		)
 	)
-	(global_label "GPIO29"
-		(shape bidirectional)
-		(at 173.99 148.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1232d3c7-5492-4585-870f-3a80e0dc922c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 173.99 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "RUN"
 		(shape bidirectional)
 		(at 123.19 87.63 180)
@@ -8261,28 +8251,6 @@
 			)
 		)
 	)
-	(global_label "GPIO23"
-		(shape bidirectional)
-		(at 173.99 130.81 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6c8a72b7-4596-4d36-8c86-0258e7f8d714")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 173.99 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "3V3_EN"
 		(shape bidirectional)
 		(at 234.95 104.14 0)
@@ -8798,28 +8766,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "GPIO24"
-		(shape bidirectional)
-		(at 173.99 133.35 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c046c03c-c2f8-4741-bd3d-92cd9bedf347")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 173.99 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 	)
@@ -9690,7 +9636,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 21.59 186.69 0)
+		(at 21.59 190.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9701,7 +9647,7 @@
 		(fields_autoplaced yes)
 		(uuid "1a01815d-8c9b-4447-8194-6234256624d7")
 		(property "Reference" "#PWR011"
-			(at 21.59 190.5 0)
+			(at 21.59 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9712,7 +9658,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 21.59 181.61 0)
+			(at 21.59 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9722,7 +9668,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 21.59 186.69 0)
+			(at 21.59 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9733,7 +9679,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 21.59 186.69 0)
+			(at 21.59 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9744,7 +9690,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 21.59 186.69 0)
+			(at 21.59 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10392,7 +10338,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 21.59 186.69 180)
+		(at 21.59 190.5 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10403,7 +10349,7 @@
 		(fields_autoplaced yes)
 		(uuid "35239641-9b2f-4300-8c5f-13bbd2297166")
 		(property "Reference" "#FLG01"
-			(at 21.59 188.595 0)
+			(at 21.59 192.405 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10414,7 +10360,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 21.59 191.77 0)
+			(at 21.59 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10424,7 +10370,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 21.59 186.69 0)
+			(at 21.59 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10435,7 +10381,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 21.59 186.69 0)
+			(at 21.59 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10446,7 +10392,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 21.59 186.69 0)
+			(at 21.59 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10701,6 +10647,84 @@
 			(project "rp2040"
 				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
 					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 12.7 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3a86c565-3172-4bc6-ad8f-20a1d0f23a91")
+		(property "Reference" "#PWR035"
+			(at 12.7 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 12.7 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 12.7 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 12.7 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 12.7 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "71577266-711d-43c2-8e95-b90929431af2")
+		)
+		(instances
+			(project "rp2040"
+				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -13918,6 +13942,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 31.75 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a7730b02-2f5f-49ca-9c98-abd4e7cd1b6a")
+		(property "Reference" "#PWR034"
+			(at 31.75 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 31.75 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 31.75 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 31.75 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3e962fe6-ac4a-4de1-88f8-d048ddf78ef8")
+		)
+		(instances
+			(project "rp2040"
+				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "LED:WS2812B")
 		(at 248.92 68.58 0)
 		(unit 1)
@@ -14000,6 +14102,84 @@
 			(project "rp2040"
 				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
 					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 31.75 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bbb2347f-2004-4e38-9e45-b21967310feb")
+		(property "Reference" "#FLG02"
+			(at 31.75 188.595 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 31.75 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 31.75 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 31.75 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "062362af-644c-47d2-aa4f-db85984ff61a")
+		)
+		(instances
+			(project "rp2040"
+				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -14752,6 +14932,84 @@
 			(project "rp2040"
 				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 12.7 189.23 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dde264bf-f04b-4592-9764-9ddf2d82c585")
+		(property "Reference" "#FLG03"
+			(at 12.7 191.135 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 12.7 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 12.7 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 12.7 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 12.7 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e3af4f68-9a72-44f2-a5e0-d9b62b606119")
+		)
+		(instances
+			(project "rp2040"
+				(path "/99cfc952-a84a-4aae-801c-3152444c0c9f"
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
