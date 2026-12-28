@@ -75,6 +75,9 @@ Here's the finished 3D view! it looks awesome
 ![Finished 3D view](docs/journal/imgs/finished%203d%20view.png)
 ![Back of Finished 3D view](docs/journal/imgs/back%20finished%20pcb.png)
 
+Here's the final, finished schematic (I kindda forgot to add this to my previous journal entry):
+![Finished Schematic](docs/journal/imgs/finished%20schematic.png)
+
 **Total time spent: 2h 0m**
 
 ## Challenges
