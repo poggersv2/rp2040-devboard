@@ -550,7 +550,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../production/3d/rp2040.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
